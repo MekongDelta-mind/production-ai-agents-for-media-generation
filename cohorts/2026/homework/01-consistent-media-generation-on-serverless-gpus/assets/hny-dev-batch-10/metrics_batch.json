@@ -1,0 +1,65 @@
+{
+  "n": 10,
+  "kids_csv": "/home/jovyan/work/production-ai-agents-for-media-generation/cohorts/2026/homework/01-consistent-media-generation-on-serverless-gpus/assets/kids_ny.csv",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "region": null,
+  "platform": null,
+  "preset": null,
+  "billing": null,
+  "started_at": "2026-12-04T06:33:08.759035+00:00",
+  "finished_at": "2026-12-04T06:33:21.049326+00:00",
+  "runtime_s": 12.29,
+  "steps": {
+    "text": {
+      "load_s": null,
+      "latency_s": {
+        "ny01": 0.001,
+        "ny02": 0.0,
+        "ny03": 0.0,
+        "ny04": 0.0,
+        "ny05": 0.0,
+        "ny06": 0.0,
+        "ny07": 0.0,
+        "ny08": 0.0,
+        "ny09": 0.0,
+        "ny10": 0.0
+      },
+      "median_s": 0.0,
+      "total_s": 0.001
+    },
+    "illustration": {
+      "load_s": 3.69,
+      "latency_s": {
+        "ny01": 0.704,
+        "ny02": 0.711,
+        "ny03": 0.708,
+        "ny04": 0.698,
+        "ny05": 0.699,
+        "ny06": 0.711,
+        "ny07": 0.706,
+        "ny08": 0.713,
+        "ny09": 0.686,
+        "ny10": 0.711
+      },
+      "median_s": 0.707,
+      "total_s": 10.737
+    },
+    "card": {
+      "load_s": null,
+      "latency_s": {
+        "ny01": 0.117,
+        "ny02": 0.123,
+        "ny03": 0.139,
+        "ny04": 0.12,
+        "ny05": 0.121,
+        "ny06": 0.123,
+        "ny07": 0.14,
+        "ny08": 0.123,
+        "ny09": 0.088,
+        "ny10": 0.12
+      },
+      "median_s": 0.122,
+      "total_s": 1.214
+    }
+  }
+}

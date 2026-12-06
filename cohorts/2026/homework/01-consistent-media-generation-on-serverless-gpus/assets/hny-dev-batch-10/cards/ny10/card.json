@@ -1,0 +1,14 @@
+{
+  "kid": {
+    "id": "ny10",
+    "name": "Arjun",
+    "age": 8,
+    "country": "USA",
+    "wish": "Dear Arjun, happy to meet you. It's great to know someone from USA. Happy New Year, 2027! May this new year bring good health and prosperity !",
+    "prompt": "A tom-n-jerry cartoon themed Happy New Year 2027 image. Country: USA. Background: The background would be the faded version flag of USA . No people, no faces, no text, no letters, no signatures, no logos, no brand names, no characters except tom-n-jerry and text except \"Happy New Year 2027!\"."
+  },
+  "wish": "Dear Arjun, happy to meet you. It's great to know someone from USA. Happy New Year, 2027! May this new year bring good health and prosperity !",
+  "mood": "warm",
+  "greeting": "Dear Arjun, happy to meet you. It's great to know someone from USA. Happy New Year, 2027! May this new year bring good health and prosperity !",
+  "image_prompt": "A tom-n-jerry cartoon themed Happy New Year 2027 image. Country: USA. Background: The background would be the faded version flag of USA . No people, no faces, no text, no letters, no signatures, no logos, no brand names, no characters except tom-n-jerry and text except \"Happy New Year 2027!\"."
+}

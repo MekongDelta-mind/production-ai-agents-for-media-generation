@@ -65,9 +65,11 @@ Which GPU did you run on?
 
 What was your median generation time per media asset, in seconds?
 
+0.8 s
 ### Question 7
 
 What is your projected cost per asset at N = 1000, in USD?
+44.5$
 
 ## Learning in Public
 
@@ -80,15 +82,24 @@ See the [learning in public guide](https://datatalks.club/docs/courses/zoomcamp-
 ```text
 Completed Module 1 of Production AI Agents for Generative Media!
 
-I ran <model> on Nebius Serverless AI and generated this <image/video/audio> (attached).
-It takes <Z> s to generate one asset (median of 10).
-At 1000 assets, one costs about $<X>.
+I ran Efficient-Large-Model/Sana_1600M_1024px_diffusers on Nebius Serverless AI and generated this image (attached one of the few).
+It takes 0.8s s to generate one asset (median of 10) on the Devlab Serverless AI.
+At 1000 assets, one costs about $44.5***.
+[
+    *** 1000 assets are not generated, cost per card is projected to 1000 cards. Based on what we use (like Endpoint/Devlab/Job for accesing the models) it may defer. 
+    For the whole experiment, I was charged around 7.84$( Subtotal=6.64$ + VAT=1.20$ ). This was because I used the Devlab which is priced as regular price. I think this cost could have been decreased a lot by using the endpoint channel to access the models. This is because my use case doesn't use heavy image+text-2-Video generation or text-2-audio generation all in one. So using a standalone devlab for the same is not economical.
+]
 
-The idea: <what you wanted to create and why you chose this topic>.
+The idea: I wanted to create the Happy New Year 2027 greeting cards with the faded background based on the user's country of origin. This gave me an idea about how to use the @Nebius's AI CLoud platform, use various channels(Endpoint, Devlab, Job) to access platform. And calculating the cost per card and projecting it producing 1000 cards. The projects cost provides a rough estimates before paying the service upfrount and allows to have an ballpark estimation of how much should it would cost for my use-case before hand. 
 
-My code: <LINK>
+Improvements:
+>The flags are not faded.
+>The images are distorted.
+>The text in the image is distorted.
 
-@DataTalksClub @Nebius
+My code and assets generated: [Link](https://github.com/MekongDelta-mind/production-ai-agents-for-media-generation/tree/hw1/cohorts/2026/homework/01-consistent-media-generation-on-serverless-gpus)
+
+@DataTalksClub @Nebius 
 ```
 
 ## Submit the results
