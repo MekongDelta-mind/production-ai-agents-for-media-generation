@@ -4,31 +4,10 @@
 > You need a Nebius project with credits. See [Module 1](../../../../01-consistent-media-generation-on-serverless-gpus/README.md).
 > Stop or delete every Endpoint, Job and DevLab when you're done. A forgotten Endpoint bills while it's RUNNING.
 
-In this homework, you generate 10 media assets on a GPU in one run and work out their cost the way [lesson 05](../../../../01-consistent-media-generation-on-serverless-gpus/05-measuring-costs.md) does.
+```
+Edited the Markdown for easy reference while filling up the form.
+```
 
-### Find a creative idea
-
-Start with what you want to create, then pick the model. Any media works: image, video, speech, music or something else. A few ideas:
-
-* A cartoon character or a comic panel
-* A birthday or holiday gift card
-* A product ad shot or a short product clip
-* A children's storybook illustration
-* A short looping video for social media
-* A personal voice greeting or a podcast intro
-* A jingle or background track
-
-You can reuse the same idea in Homework 3, so pick one you like.
-
-### Pick a model and how to run it
-
-Any open model works. The [Serverless AI Cookbook templates](https://github.com/nebius/serverless-ai-cookbook/blob/main/templates/README.md) deploy image, video, speech and music models in a few clicks.
-
-Run it any way from Module 1: an Endpoint called from your laptop, a DevLab, or a Job.
-
-The easiest path is Sana with the lesson 02 notebook: it records the times for you.
-
-Run on a preemptible (spot) GPU when you can: it's cheaper and leaves more of your credits for the next modules. The cookbook templates and the lesson 04 Job are preemptible by default. A DevLab bills at the regular price.
 
 ### Generate and measure
 
