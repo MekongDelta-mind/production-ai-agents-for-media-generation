@@ -199,3 +199,7 @@ When you have all the answers, submit them on the course platform:
 * Submit your results in the [homework form](https://datatalks.club/courses/production-ai-agents-generative-media/2026/homework/module2)
 * Add the link to your code, which is the notebooks with your runs
 * It's possible that your answers won't match exactly. If it's the case, select the closest one.
+
+# Doubts
+
+When we setup the object store creds in teh aws, we are not using the aws as such. So when we start a object store it creates the bucket that is s3 on the aws through the Nebius account as the user. So when we set the aws credential we are using the Nebius's rented s3 on aws which can only be accessed by those Nebius AI cloud profiles which have `admins` in their `Administration>>IAM>>admins permissions` ?? What is the workflow in reality?

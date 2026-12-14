@@ -14,8 +14,8 @@ from pydantic_ai.messages import FunctionToolCallEvent
 
 MODEL_NAME = "zai-org/GLM-5.3-Flash"  # the model from 2.2 # 0.15 i/p and 0.5 o/p
 FALLBACK_NAMES = (
-    "google/gemma-3-27b-it", # 0.1 i/p and 0.5 o/p
-    # "MiniMaxAI/MiniMax-M3.1-Flash", 
+    # "google/gemma-3-27b-it", # 0.1 i/p and 0.5 o/p
+    "MiniMaxAI/MiniMax-M3.1-Flash", 
     "nvidia/Nemotron-3.5-Super-VL"  # 0.3 i/p and 0.9o/p
     )
 
