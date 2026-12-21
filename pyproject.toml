@@ -16,6 +16,7 @@ dependencies = [
     "mcp>=2,<3",
     "python-dotenv>=1.2.4",
     "nebius-serverless>=0.2.1,<0.3",
+    "pandas>=3.1.2",
 ]
 
 [project.optional-dependencies]
